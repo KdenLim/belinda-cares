@@ -1,0 +1,19 @@
+Stock photograph used in the homepage concept
+
+Source selected by the user:
+https://www.pexels.com/photo/close-up-of-elderly-hands-holding-in-comfort-33525563/
+
+Image ID: 33525563
+Downloaded from Pexels' image CDN:
+https://images.pexels.com/photos/33525563/pexels-photo-33525563.jpeg?auto=compress&cs=tinysrgb&w=1200&q=85
+
+License reference:
+https://www.pexels.com/license/
+
+Local variants: comfort-hands-640.webp and comfort-hands-1200.webp.
+Resized and compressed from the supplied photo; no artificial content added.
+Displayed crops use CSS object-fit. The page links back to the source photo.
+
+This is a stock image, not a photograph taken at Belinda Elderly Care Centre.
+No person in the photograph is claimed to be a resident, staff member or
+endorser of the centre or of this redesign proposal.
