@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "viewports": [
+    {
+      "viewport": "390x844",
+      "above_fold": {
+        ".brand": {
+          "x": 20,
+          "y": 49.5,
+          "width": 350,
+          "height": 56
+        },
+        "h1": {
+          "x": 20,
+          "y": 231.6,
+          "width": 350,
+          "height": 94.6
+        },
+        ".primary": {
+          "x": 20,
+          "y": 421.6,
+          "width": 350,
+          "height": 56
+        }
+      },
+      "tap_targets": "All visible links at least 44px high",
+      "navigation": "Primary enquiry and all navigation anchors passed",
+      "external_links": "Map, call, email and photo-credit links click-tested without contacting anyone",
+      "keyboard": "Skip link, visible focus and contact target focus passed",
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "external_asset_requests": 0
+    },
+    {
+      "viewport": "1440x1000",
+      "above_fold": {
+        ".brand": {
+          "x": 128,
+          "y": 59,
+          "width": 164.3,
+          "height": 57.5
+        },
+        "h1": {
+          "x": 128,
+          "y": 271.9,
+          "width": 557,
+          "height": 228.9
+        },
+        ".primary": {
+          "x": 128,
+          "y": 617.5,
+          "width": 229.9,
+          "height": 56
+        }
+      },
+      "tap_targets": "All visible links at least 44px high",
+      "navigation": "Primary enquiry and all navigation anchors passed",
+      "external_links": "Map, call, email and photo-credit links click-tested without contacting anyone",
+      "keyboard": "Skip link, visible focus and contact target focus passed",
+      "horizontal_overflow": false,
+      "console_errors": [],
+      "external_asset_requests": 0
+    }
+  ],
+  "contrast_ratios": {
+    "body": 11.38,
+    "muted": 6.1,
+    "contact-muted": 5.57,
+    "button": 9.1,
+    "review-strip": 6.57,
+    "image-caption": 5.57,
+    "focus-on-cream": 5.74,
+    "focus-on-contact": 5.24
+  },
+  "page_bytes": 10238,
+  "design_audit": "0/10 template tells: editorial serif, left-aligned hierarchy, no tile grid, gradients, blur or invented statistics. User-selected stock photo is local, compressed and clearly distinguished from centre photography."
+}

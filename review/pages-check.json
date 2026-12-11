@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "publicly_deployed": false,
+  "checks": [
+    {
+      "width": 390,
+      "project_subpath": "/belinda-care-centre/",
+      "status": "PASS",
+      "image_loaded": true,
+      "http_failures": [],
+      "third_party_requests": []
+    },
+    {
+      "width": 1440,
+      "project_subpath": "/belinda-care-centre/",
+      "status": "PASS",
+      "image_loaded": true,
+      "http_failures": [],
+      "third_party_requests": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "width": 390,
+    "axe_version": "4.10.3",
+    "violations": [],
+    "passes": 37,
+    "manual_review_items": []
+  },
+  {
+    "width": 1440,
+    "axe_version": "4.10.3",
+    "violations": [],
+    "passes": 37,
+    "manual_review_items": []
+  }
+]
